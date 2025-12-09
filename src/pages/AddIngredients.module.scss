@@ -1,0 +1,211 @@
+.container {
+  padding: 30px;
+  background-color: #f9f9f9;
+  min-height: calc(100vh - 70px);
+
+  @media (max-width: 1024px) {
+    padding: 24px;
+  }
+
+  @media (max-width: 768px) {
+    padding: 20px 16px;
+  }
+
+  @media (max-width: 480px) {
+    padding: 16px 12px;
+  }
+}
+
+.breadcrumbs {
+  font-size: 14px;
+  color: #2F522F;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.separator {
+  color: #999;
+}
+
+.progressBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+  padding: 20px 0;
+  position: relative;
+  gap: 0;
+
+  @media (max-width: 900px) {
+    flex-wrap: wrap;
+    row-gap: 18px;
+  }
+
+  @media (max-width: 640px) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  z-index: 1;
+  flex: 1;
+
+  &:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: calc(50% + 20px);
+    width: calc(100% - 40px);
+    height: 1px;
+    background-color: #e0e0e0;
+    z-index: 0;
+  }
+}
+
+.stepCircle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+  border: 2px solid #e0e0e0;
+  color: #999;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.stepLabel {
+  font-size: 12px;
+  color: #666;
+  text-align: center;
+}
+
+.step.completed {
+  .stepCircle {
+    background-color: #ffffff;
+    border-color: #e0e0e0;
+    color: #999;
+  }
+
+  .stepLabel {
+    color: #999;
+  }
+}
+
+.step.active {
+  .stepCircle {
+    background-color: #39663A;
+    border-color: #39663A;
+    color: #ffffff;
+  }
+
+  .stepLabel {
+    color: #39663A;
+    font-weight: 600;
+  }
+}
+
+.step.pending {
+  .stepCircle {
+    background-color: #ffffff;
+    border-color: #e0e0e0;
+    color: #999;
+  }
+
+  .stepLabel {
+    color: #999;
+  }
+}
+
+// .formContainer {
+//   background-color: #ffffff;
+//   border-radius: 8px;
+//   padding: 30px;
+//   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+//   margin-bottom: 30px;
+// }
+
+.buttonGroup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 0;
+
+  @media (max-width: 640px) {
+    flex-direction: column;
+    align-items: stretch;
+
+    button {
+      width: 100%;
+    }
+  }
+}
+
+.rightButtons {
+  margin-left: auto;
+}
+
+.previousButton {
+  padding: 12px 30px;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: #f5f5f5;
+  }
+}
+
+.nextButton {
+  padding: 12px 30px;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: #f5f5f5;
+  }
+}
+
+.saveButton {
+  padding: 12px 30px;
+  background-color: #39663A;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: #1b5e20;
+  }
+}
+

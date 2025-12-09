@@ -1,0 +1,128 @@
+.topbar {
+  width: 100%;
+  height: 72px;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 32px;
+  box-shadow: 0px 0px 14px 0px rgba(204, 204, 204, 0.25);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+}
+
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.backButton {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background-color: #f5f5f5;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2F522F;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: #e8e8e8;
+  }
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logoIcon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.logoText {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2F522F;
+  letter-spacing: 1px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.rightSection {
+  display: flex;
+  align-items: center;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.userDetails {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+}
+
+.userName {
+  font-size: 14px;
+  font-weight: 500;
+  color: #2F522F;
+  margin-bottom: 2px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.userRole {
+  font-size: 12px;
+  color: #666;
+  font-family: 'Poppins', sans-serif;
+}
+
+.userAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .avatar-placeholder {
+    width: 100%;
+    height: 100%;
+    background-color: #e0e0e0;
+  }
+}
+

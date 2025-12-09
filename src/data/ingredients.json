@@ -1,0 +1,309 @@
+[
+  {
+    "id": "1",
+    "name": "Khus Khus",
+    "scientificName": "Papaver somniferum",
+    "sanskritName": "अफीम",
+    "description": "A versatile herb that enhances fertility and aids in treating insomnia. It has a calming effect on the nervous system and helps in managing anxiety and stress-related conditions.",
+    "status": "Active",
+    "image": "",
+    "whyToUse": [
+      "Khus Khus is valued for its calming properties and ability to promote restful sleep.",
+      "It helps in managing anxiety and stress-related conditions effectively."
+    ],
+    "benefits": [
+      {
+        "emoji": "💚",
+        "text": "Enhances fertility and reproductive health."
+      },
+      {
+        "emoji": "😴",
+        "text": "Aids in treating insomnia and promotes better sleep."
+      },
+      {
+        "emoji": "🧘",
+        "text": "Calms the nervous system and reduces anxiety."
+      }
+    ],
+    "properties": {
+      "rasa": "Katu (Pungent)",
+      "veerya": "Ushna (Hot)",
+      "guna": "Laghu (Light), Ruksha (Dry)",
+      "vipaka": "Katu (Pungent)",
+      "prakritiImpact": {
+        "vata": "Balanced",
+        "vataReason": "none",
+        "kapha": "Balanced",
+        "kaphaReason": "none",
+        "pitta": "Unbalanced",
+        "pittaReason": "if taken in excessive amount"
+      },
+      "formulations": [
+        "Khus Khus Churna",
+        "Khus Khus Vati"
+      ]
+    },
+    "other": {
+      "therapeuticUses": [
+        "Anidra (Insomnia)",
+        "Chittodvega (Anxiety)",
+        "Shukra Kshaya (Low Sperm Count)"
+      ],
+      "plantParts": [
+        {
+          "part": "Leaf",
+          "description": "Used for calming effects and sleep disorders."
+        },
+        {
+          "part": "Root",
+          "description": "Beneficial for reproductive health."
+        }
+      ],
+      "bestCombinedWith": ["Brahmi", "Ashwagandha", "Shankhpushpi"],
+      "geographicalLocations": "Native to India, particularly in the northern regions. Also found in parts of Asia and Europe."
+    }
+  },
+  {
+    "id": "2",
+    "name": "Rakta Chandan",
+    "scientificName": "Pterocarpus santalinus",
+    "sanskritName": "रक्त चंदन",
+    "description": "Also known as Red Sandalwood, this herb is prized for its skin-enhancing properties. It helps in treating various skin conditions and has cooling effects on the body.",
+    "status": "Active",
+    "image": "",
+    "whyToUse": [
+      "Rakta Chandan is excellent for skin health and treating various dermatological conditions.",
+      "It has natural cooling properties that help balance body temperature."
+    ],
+    "benefits": [
+      {
+        "emoji": "✨",
+        "text": "Enhances skin complexion and treats skin disorders."
+      },
+      {
+        "emoji": "❄️",
+        "text": "Provides cooling effect and reduces body heat."
+      },
+      {
+        "emoji": "🩹",
+        "text": "Helps in wound healing and reducing inflammation."
+      }
+    ],
+    "properties": {
+      "rasa": "Tikta (Bitter), Madhura (Sweet)",
+      "veerya": "Shita (Cold)",
+      "guna": "Laghu (Light), Ruksha (Dry)",
+      "vipaka": "Katu (Pungent)",
+      "prakritiImpact": {
+        "vata": "Balanced",
+        "vataReason": "none",
+        "kapha": "Mildly Increasing",
+        "kaphaReason": "when used in excess",
+        "pitta": "Balanced",
+        "pittaReason": "none"
+      },
+      "formulations": [
+        "Rakta Chandan Churna",
+        "Chandanadi Taila"
+      ]
+    },
+    "other": {
+      "therapeuticUses": [
+        "Kushta (Skin Diseases)",
+        "Daha (Burning Sensation)",
+        "Raktapitta (Bleeding Disorders)"
+      ],
+      "plantParts": [
+        {
+          "part": "Bark",
+          "description": "Used for skin treatments and cooling preparations."
+        },
+        {
+          "part": "Heartwood",
+          "description": "Most potent part, used in various formulations."
+        }
+      ],
+      "bestCombinedWith": ["Manjistha", "Neem", "Turmeric"],
+      "geographicalLocations": "Native to the Eastern Ghats of India, particularly Andhra Pradesh and Tamil Nadu."
+    }
+  },
+  {
+    "id": "3",
+    "name": "Swarn Bhashm",
+    "scientificName": "Swarna Bhasma",
+    "sanskritName": "स्वर्ण भस्म",
+    "description": "A metallic preparation in Ayurveda, believed to enhance stamina, strength, and overall vitality. It is used in various formulations for rejuvenation and energy enhancement.",
+    "status": "Active",
+    "image": "",
+    "whyToUse": [
+      "Swarn Bhashm is valued for its ability to enhance physical strength and stamina.",
+      "It helps in improving overall vitality and energy levels.",
+      "Used in various rejuvenation therapies in Ayurveda."
+    ],
+    "benefits": [
+      {
+        "emoji": "💪",
+        "text": "Enhances physical strength and stamina."
+      },
+      {
+        "emoji": "⚡",
+        "text": "Boosts overall vitality and energy levels."
+      },
+      {
+        "emoji": "🔄",
+        "text": "Supports rejuvenation and anti-aging properties."
+      }
+    ],
+    "properties": {
+      "rasa": "Madhura (Sweet)",
+      "veerya": "Shita (Cold)",
+      "guna": "Laghu (Light), Snigdha (Unctuous)",
+      "vipaka": "Madhura (Sweet)",
+      "prakritiImpact": {
+        "vata": "Balanced",
+        "vataReason": "none",
+        "kapha": "Balanced",
+        "kaphaReason": "none",
+        "pitta": "Balanced",
+        "pittaReason": "none"
+      },
+      "formulations": [
+        "Swarn Bhasma",
+        "Swarn Makshik Bhasma"
+      ]
+    },
+    "other": {
+      "therapeuticUses": [
+        "Daurbalya (Weakness)",
+        "Kshaya (Consumption)",
+        "Shukra Kshaya (Low Sperm Count)"
+      ],
+      "plantParts": [],
+      "bestCombinedWith": ["Ashwagandha", "Shatavari", "Guduchi"],
+      "geographicalLocations": "Prepared in specialized Ayurvedic pharmacies across India."
+    }
+  },
+  {
+    "id": "4",
+    "name": "Giloy",
+    "scientificName": "Tinospora cordifolia",
+    "sanskritName": "गुडूची",
+    "description": "A powerful immunomodulator that boosts overall immunity. It also aids in digestion and helps in managing various health conditions.",
+    "status": "Active",
+    "image": "",
+    "whyToUse": [
+      "Giloy is known for its powerful immune-boosting properties.",
+      "It helps in improving digestion and metabolism.",
+      "Effective in managing fever and inflammatory conditions."
+    ],
+    "benefits": [
+      {
+        "emoji": "🛡️",
+        "text": "Boosts overall immunity and resistance to diseases."
+      },
+      {
+        "emoji": "🔥",
+        "text": "Aids in digestion and improves metabolism."
+      },
+      {
+        "emoji": "🌡️",
+        "text": "Helps in managing fever and inflammatory conditions."
+      }
+    ],
+    "properties": {
+      "rasa": "Tikta (Bitter), Kashaya (Astringent)",
+      "veerya": "Ushna (Hot)",
+      "guna": "Laghu (Light), Snigdha (Unctuous)",
+      "vipaka": "Madhura (Sweet)",
+      "prakritiImpact": {
+        "vata": "Balanced",
+        "vataReason": "none",
+        "kapha": "Balanced",
+        "kaphaReason": "none",
+        "pitta": "Balanced",
+        "pittaReason": "none"
+      },
+      "formulations": [
+        "Guduchi Satva",
+        "Guduchi Churna"
+      ]
+    },
+    "other": {
+      "therapeuticUses": [
+        "Jwara (Fever)",
+        "Pandu (Anemia)",
+        "Kamala (Jaundice)"
+      ],
+      "plantParts": [
+        {
+          "part": "Stem",
+          "description": "Most commonly used part for immune support and fever management."
+        }
+      ],
+      "bestCombinedWith": ["Neem", "Turmeric", "Amla"],
+      "geographicalLocations": "Found throughout India, especially in tropical and subtropical regions."
+    }
+  },
+  {
+    "id": "5",
+    "name": "Bhringraj",
+    "scientificName": "Eclipta prostrata",
+    "sanskritName": "भृंगराज",
+    "description": "Known as the 'King of Hair', this herb is renowned for preventing hair loss and treating various hair and scalp conditions.",
+    "status": "Active",
+    "image": "",
+    "whyToUse": [
+      "Bhringraj is highly effective in preventing hair loss and promoting hair growth.",
+      "It helps in treating premature graying of hair.",
+      "Beneficial for scalp health and maintaining healthy hair."
+    ],
+    "benefits": [
+      {
+        "emoji": "💇",
+        "text": "Prevents hair loss and promotes hair growth."
+      },
+      {
+        "emoji": "⚫",
+        "text": "Helps in preventing premature graying of hair."
+      },
+      {
+        "emoji": "✨",
+        "text": "Improves scalp health and hair texture."
+      }
+    ],
+    "properties": {
+      "rasa": "Tikta (Bitter), Katu (Pungent)",
+      "veerya": "Ushna (Hot)",
+      "guna": "Laghu (Light), Ruksha (Dry)",
+      "vipaka": "Katu (Pungent)",
+      "prakritiImpact": {
+        "vata": "Balanced",
+        "vataReason": "none",
+        "kapha": "Balanced",
+        "kaphaReason": "none",
+        "pitta": "Balanced",
+        "pittaReason": "none"
+      },
+      "formulations": [
+        "Bhringraj Taila",
+        "Bhringraj Churna"
+      ]
+    },
+    "other": {
+      "therapeuticUses": [
+        "Khalitya (Hair Loss)",
+        "Palitya (Premature Graying)",
+        "Indralupta (Alopecia)"
+      ],
+      "plantParts": [
+        {
+          "part": "Whole Plant",
+          "description": "Used for hair care and scalp treatments."
+        }
+      ],
+      "bestCombinedWith": ["Amla", "Brahmi", "Neem"],
+      "geographicalLocations": "Found throughout India, especially in moist and marshy areas."
+    }
+  }
+]
+
